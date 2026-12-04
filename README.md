@@ -58,3 +58,7 @@ As duas coleções possuem o padrão de painel lateral e exportações CSS/JSON/
 [Palette Factory](tools/palette-factory.html) — gerador HSL, Light/Dark, cinco harmonias, editor, comparação e exportações CSS/JSON/HTML. O HTML exportado preserva configurações e edições. [Documentação](tools/README.md).
 
 Catálogo atualizado: 126 temas fixos, 20 famílias, 21 editores de coleção e um gerador de paletas. A geração de cores não é contada como tema fixo.
+
+## Release
+
+Versão 1.0.0. Consulte [CHANGELOG.md](CHANGELOG.md) e [GitHub Releases](https://github.com/dante-souza/palettes/releases). A publicação é acionada por mudanças em `VERSION` na `main` ou manualmente pelo workflow Release, após validação estática. O ZIP de código-fonte contém o portal offline completo. GitHub Pages não está habilitado; a release não altera a visibilidade do repositório.
