@@ -46,3 +46,15 @@ As famílias clássicas agora incluem variantes claras, terminais e derivados Ba
 - [Futuristic](futuristic/index.html) — 8 temas; [editor](futuristic/palette.html), [JSON](futuristic/palettes.json).
 
 As duas coleções possuem o padrão de painel lateral e exportações CSS/JSON/HTML interativo. Os tons iniciais foram complementados por tokens semânticos e de texto. Catálogo total: 104 temas, 17 famílias e 18 editores (Vivo possui Light e Dark separados).
+
+## Nature, Luxury e Monochrome
+
+- [Nature](nature/index.html) — 8 temas; [editor](nature/palette.html), [JSON](nature/palettes.json).
+- [Luxury](luxury/index.html) — 8 temas; [editor](luxury/palette.html), [JSON](luxury/palettes.json).
+- [Monochrome](monochrome/index.html) — 6 temas; [editor](monochrome/palette.html), [JSON](monochrome/palettes.json).
+
+## Ferramentas
+
+[Palette Factory](tools/palette-factory.html) — gerador HSL, Light/Dark, cinco harmonias, editor, comparação e exportações CSS/JSON/HTML. O HTML exportado preserva configurações e edições. [Documentação](tools/README.md).
+
+Catálogo atualizado: 126 temas fixos, 20 famílias, 21 editores de coleção e um gerador de paletas. A geração de cores não é contada como tema fixo.

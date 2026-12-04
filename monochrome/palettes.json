@@ -1,0 +1,204 @@
+{
+  "family": "Monochrome",
+  "origin": "Palettes — coleção autoral",
+  "themes": [
+    {
+      "id": "pure-black",
+      "name": "Pure Black",
+      "desc": "Preto absoluto",
+      "colors": {
+        "bg": "#000000",
+        "surface": "#101010",
+        "subtle": "#202020",
+        "accent": "#D0D0D0",
+        "purple": "#707070",
+        "cyan": "#A0A0A0",
+        "green": "#84D3A0",
+        "orange": "#E8AF75",
+        "yellow": "#EAD085",
+        "red": "#F0808A",
+        "text": "#FFFFFF",
+        "muted": "#A0A0A0",
+        "shade": "#404040"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#000000",
+        "#101010",
+        "#202020",
+        "#404040",
+        "#707070",
+        "#A0A0A0",
+        "#D0D0D0",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "desc": "Escala de cinzas fria",
+      "colors": {
+        "bg": "#101114",
+        "surface": "#1C1E23",
+        "subtle": "#2D3037",
+        "accent": "#C9CED8",
+        "purple": "#6D7482",
+        "cyan": "#9CA3AF",
+        "green": "#86D0A8",
+        "orange": "#E8AF80",
+        "yellow": "#EAD085",
+        "red": "#F0808A",
+        "text": "#F1F3F6",
+        "muted": "#9CA3AF",
+        "shade": "#484C57"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#101114",
+        "#1C1E23",
+        "#2D3037",
+        "#484C57",
+        "#6D7482",
+        "#9CA3AF",
+        "#C9CED8",
+        "#F1F3F6"
+      ]
+    },
+    {
+      "id": "sepia",
+      "name": "Sepia",
+      "desc": "Papel e fotografia antiga",
+      "colors": {
+        "bg": "#17130E",
+        "surface": "#282018",
+        "subtle": "#3D3021",
+        "accent": "#E0CEB1",
+        "purple": "#987A56",
+        "cyan": "#C3A780",
+        "green": "#A9C59A",
+        "orange": "#DBAD78",
+        "yellow": "#E8CB84",
+        "red": "#E58D80",
+        "text": "#F5EBD9",
+        "muted": "#C3A780",
+        "shade": "#665039"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#17130E",
+        "#282018",
+        "#3D3021",
+        "#665039",
+        "#987A56",
+        "#C3A780",
+        "#E0CEB1",
+        "#F5EBD9"
+      ]
+    },
+    {
+      "id": "phosphor-green",
+      "name": "Phosphor Green",
+      "desc": "Terminal verde monocromático",
+      "colors": {
+        "bg": "#000800",
+        "surface": "#041504",
+        "subtle": "#0D2A0D",
+        "accent": "#80EE80",
+        "purple": "#278A27",
+        "cyan": "#48C748",
+        "green": "#80EE80",
+        "orange": "#FFAD63",
+        "yellow": "#F7E58A",
+        "red": "#FF7777",
+        "text": "#C9FFC9",
+        "muted": "#80EE80",
+        "shade": "#185218"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#000800",
+        "#041504",
+        "#0D2A0D",
+        "#185218",
+        "#278A27",
+        "#48C748",
+        "#80EE80",
+        "#C9FFC9"
+      ]
+    },
+    {
+      "id": "phosphor-amber",
+      "name": "Phosphor Amber",
+      "desc": "Terminal âmbar monocromático",
+      "colors": {
+        "bg": "#0A0600",
+        "surface": "#1A1000",
+        "subtle": "#302000",
+        "accent": "#FFB52E",
+        "purple": "#986200",
+        "cyan": "#D88B00",
+        "green": "#A8DB9A",
+        "orange": "#FFAB55",
+        "yellow": "#FFE0A0",
+        "red": "#FF7777",
+        "text": "#FFE0A0",
+        "muted": "#FFB52E",
+        "shade": "#654100"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#0A0600",
+        "#1A1000",
+        "#302000",
+        "#654100",
+        "#986200",
+        "#D88B00",
+        "#FFB52E",
+        "#FFE0A0"
+      ]
+    },
+    {
+      "id": "cobalt",
+      "name": "Cobalt",
+      "desc": "Escala azul monocromática",
+      "colors": {
+        "bg": "#060A15",
+        "surface": "#0D1730",
+        "subtle": "#15264B",
+        "accent": "#A2C3FF",
+        "purple": "#3867AE",
+        "cyan": "#6495ED",
+        "green": "#89D6AE",
+        "orange": "#FFB078",
+        "yellow": "#F5D681",
+        "red": "#FF8193",
+        "text": "#E0EBFF",
+        "muted": "#A2C3FF",
+        "shade": "#244479"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#060A15",
+        "#0D1730",
+        "#15264B",
+        "#244479",
+        "#3867AE",
+        "#6495ED",
+        "#A2C3FF",
+        "#E0EBFF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "family": "Nature",
+  "origin": "Palettes — coleção autoral",
+  "themes": [
+    {
+      "id": "amethyst",
+      "name": "Amethyst",
+      "desc": "Ametista e violeta mineral",
+      "colors": {
+        "bg": "#120D1C",
+        "surface": "#20162E",
+        "subtle": "#352346",
+        "accent": "#C094F9",
+        "purple": "#E0B0FF",
+        "cyan": "#80DDE4",
+        "green": "#F4CE85",
+        "orange": "#F0B97A",
+        "yellow": "#F5CF82",
+        "red": "#F17E9E",
+        "text": "#F2E8FC",
+        "muted": "#C4B0D6",
+        "tone1": "#8ED6AB"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#120D1C",
+        "#20162E",
+        "#352346",
+        "#C094F9",
+        "#E0B0FF",
+        "#80DDE4",
+        "#8ED6AB",
+        "#F4CE85"
+      ]
+    },
+    {
+      "id": "malachite",
+      "name": "Malachite",
+      "desc": "Malaquita e esmeralda",
+      "colors": {
+        "bg": "#071710",
+        "surface": "#10271D",
+        "subtle": "#1D4030",
+        "accent": "#45D69A",
+        "purple": "#8FF5C8",
+        "cyan": "#56C8B9",
+        "green": "#D6DA95",
+        "orange": "#E5B76C",
+        "yellow": "#EBE69C",
+        "red": "#F47C88",
+        "text": "#E5F7EE",
+        "muted": "#A6CBBB"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#071710",
+        "#10271D",
+        "#1D4030",
+        "#45D69A",
+        "#8FF5C8",
+        "#56C8B9",
+        "#D6DA95",
+        "#E5B76C"
+      ]
+    },
+    {
+      "id": "obsidian-gold",
+      "name": "Obsidian Gold",
+      "desc": "Vidro vulcânico e ouro",
+      "colors": {
+        "bg": "#0A0908",
+        "surface": "#181511",
+        "subtle": "#2D251A",
+        "accent": "#D4AF37",
+        "purple": "#F4DB97",
+        "cyan": "#B9A6D3",
+        "green": "#86AD94",
+        "orange": "#E17B63",
+        "yellow": "#F4DB97",
+        "red": "#F27B74",
+        "text": "#F5ECD9",
+        "muted": "#C7B99D"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#0A0908",
+        "#181511",
+        "#2D251A",
+        "#D4AF37",
+        "#F4DB97",
+        "#B9A6D3",
+        "#86AD94",
+        "#E17B63"
+      ]
+    },
+    {
+      "id": "volcanic",
+      "name": "Volcanic",
+      "desc": "Lava e rocha vulcânica",
+      "colors": {
+        "bg": "#100706",
+        "surface": "#22100D",
+        "subtle": "#351B15",
+        "accent": "#FF542E",
+        "purple": "#FF9466",
+        "cyan": "#FFD166",
+        "green": "#8FAF9B",
+        "orange": "#FF9466",
+        "yellow": "#FFD166",
+        "red": "#FF6975",
+        "text": "#F7E7E1",
+        "muted": "#CCA99D",
+        "tone1": "#D69B8B"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#100706",
+        "#22100D",
+        "#351B15",
+        "#FF542E",
+        "#FF9466",
+        "#FFD166",
+        "#D69B8B",
+        "#8FAF9B"
+      ]
+    },
+    {
+      "id": "arctic",
+      "name": "Arctic",
+      "desc": "Gelo e aurora polar",
+      "colors": {
+        "bg": "#09131F",
+        "surface": "#122337",
+        "subtle": "#203B52",
+        "accent": "#A8E6FF",
+        "purple": "#7CC4ED",
+        "cyan": "#B7B4FF",
+        "green": "#81F5D1",
+        "orange": "#F8B98A",
+        "yellow": "#F5DF9B",
+        "red": "#FF8097",
+        "text": "#ECF8FF",
+        "muted": "#A9C3D7"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#09131F",
+        "#122337",
+        "#203B52",
+        "#A8E6FF",
+        "#7CC4ED",
+        "#B7B4FF",
+        "#81F5D1",
+        "#ECF8FF"
+      ]
+    },
+    {
+      "id": "deep-forest",
+      "name": "Deep Forest",
+      "desc": "Floresta primitiva",
+      "colors": {
+        "bg": "#0A100B",
+        "surface": "#162219",
+        "subtle": "#263B2A",
+        "accent": "#8FBF78",
+        "purple": "#B9DCA5",
+        "cyan": "#D6BC80",
+        "green": "#B9DCA5",
+        "orange": "#E6A58B",
+        "yellow": "#D6BC80",
+        "red": "#F08E88",
+        "text": "#EAF2E4",
+        "muted": "#B1C2A8",
+        "tone1": "#7AB8A2"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#0A100B",
+        "#162219",
+        "#263B2A",
+        "#8FBF78",
+        "#B9DCA5",
+        "#D6BC80",
+        "#7AB8A2",
+        "#E6A58B"
+      ]
+    },
+    {
+      "id": "desert-night",
+      "name": "Desert Night",
+      "desc": "Areia sob o céu noturno",
+      "colors": {
+        "bg": "#18120F",
+        "surface": "#2A211A",
+        "subtle": "#403126",
+        "accent": "#DDB892",
+        "purple": "#F1D4AA",
+        "cyan": "#C48E78",
+        "green": "#A6C4A0",
+        "orange": "#C48E78",
+        "yellow": "#F1D4AA",
+        "red": "#D9898B",
+        "text": "#F4E5D5",
+        "muted": "#C6B39F",
+        "tone1": "#8AABC0",
+        "tone2": "#D5A3A8"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#18120F",
+        "#2A211A",
+        "#403126",
+        "#DDB892",
+        "#F1D4AA",
+        "#C48E78",
+        "#8AABC0",
+        "#D5A3A8"
+      ]
+    },
+    {
+      "id": "bioluminescence",
+      "name": "Bioluminescence",
+      "desc": "Organismos abissais luminosos",
+      "colors": {
+        "bg": "#020C12",
+        "surface": "#071D26",
+        "subtle": "#10313A",
+        "accent": "#00F5D4",
+        "purple": "#00BBF9",
+        "cyan": "#9B5DE5",
+        "green": "#81FFB2",
+        "orange": "#FFB875",
+        "yellow": "#F5EF8D",
+        "red": "#F15BB5",
+        "text": "#E3FAFF",
+        "muted": "#94BFC9"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#020C12",
+        "#071D26",
+        "#10313A",
+        "#00F5D4",
+        "#00BBF9",
+        "#9B5DE5",
+        "#81FFB2",
+        "#F15BB5"
+      ]
+    }
+  ]
+}

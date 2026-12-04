@@ -1,0 +1,263 @@
+{
+  "family": "Luxury",
+  "origin": "Palettes — coleção autoral",
+  "themes": [
+    {
+      "id": "champagne",
+      "name": "Champagne",
+      "desc": "Champanhe e dourado suave",
+      "colors": {
+        "bg": "#14120F",
+        "surface": "#221E18",
+        "subtle": "#383026",
+        "accent": "#E8D2A8",
+        "purple": "#C9AC7C",
+        "cyan": "#F5E6CA",
+        "green": "#9EB6A5",
+        "orange": "#C88B80",
+        "yellow": "#F5E6CA",
+        "red": "#E48E8B",
+        "text": "#F7F0E3",
+        "muted": "#C7BBA5"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#14120F",
+        "#221E18",
+        "#383026",
+        "#E8D2A8",
+        "#C9AC7C",
+        "#F5E6CA",
+        "#9EB6A5",
+        "#C88B80"
+      ]
+    },
+    {
+      "id": "burgundy",
+      "name": "Burgundy",
+      "desc": "Vinho e cobre",
+      "colors": {
+        "bg": "#170B10",
+        "surface": "#29131C",
+        "subtle": "#41202D",
+        "accent": "#C65D79",
+        "purple": "#E7A3AF",
+        "cyan": "#D7A46D",
+        "green": "#A3BBA7",
+        "orange": "#D7A46D",
+        "yellow": "#E8CEB1",
+        "red": "#F0838E",
+        "text": "#F8E9E8",
+        "muted": "#C9AEB5"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#170B10",
+        "#29131C",
+        "#41202D",
+        "#C65D79",
+        "#E7A3AF",
+        "#D7A46D",
+        "#E8CEB1",
+        "#A3BBA7"
+      ]
+    },
+    {
+      "id": "sapphire",
+      "name": "Sapphire",
+      "desc": "Safira e platina",
+      "colors": {
+        "bg": "#080F20",
+        "surface": "#101D34",
+        "subtle": "#20324E",
+        "accent": "#6495ED",
+        "purple": "#A7BFF5",
+        "cyan": "#D8E4F4",
+        "green": "#77D9CB",
+        "orange": "#E9B88B",
+        "yellow": "#F4D998",
+        "red": "#EB8799",
+        "text": "#EAF0FA",
+        "muted": "#A8B9D3",
+        "tone1": "#C7B2E4"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#080F20",
+        "#101D34",
+        "#20324E",
+        "#6495ED",
+        "#A7BFF5",
+        "#D8E4F4",
+        "#77D9CB",
+        "#C7B2E4"
+      ]
+    },
+    {
+      "id": "velvet",
+      "name": "Velvet",
+      "desc": "Veludo púrpura",
+      "colors": {
+        "bg": "#150E20",
+        "surface": "#24172F",
+        "subtle": "#392447",
+        "accent": "#B58BD4",
+        "purple": "#E3BEFA",
+        "cyan": "#D1A676",
+        "green": "#A2D4CF",
+        "orange": "#D1A676",
+        "yellow": "#F1D295",
+        "red": "#E99CB5",
+        "text": "#F3E8FA",
+        "muted": "#C4AFD4"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#150E20",
+        "#24172F",
+        "#392447",
+        "#B58BD4",
+        "#E3BEFA",
+        "#D1A676",
+        "#A2D4CF",
+        "#E99CB5"
+      ]
+    },
+    {
+      "id": "rose-gold",
+      "name": "Rose Gold",
+      "desc": "Ouro rosé",
+      "colors": {
+        "bg": "#181014",
+        "surface": "#291D24",
+        "subtle": "#412D36",
+        "accent": "#E4AB9C",
+        "purple": "#F5CFBD",
+        "cyan": "#BFA4C8",
+        "green": "#A5C2BC",
+        "orange": "#E4AB9C",
+        "yellow": "#F5CFBD",
+        "red": "#D68E92",
+        "text": "#F9E8E6",
+        "muted": "#CDB5BE"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#181014",
+        "#291D24",
+        "#412D36",
+        "#E4AB9C",
+        "#F5CFBD",
+        "#BFA4C8",
+        "#A5C2BC",
+        "#D68E92"
+      ]
+    },
+    {
+      "id": "platinum",
+      "name": "Platinum",
+      "desc": "Prata e grafite",
+      "colors": {
+        "bg": "#101114",
+        "surface": "#1E2025",
+        "subtle": "#33373F",
+        "accent": "#E2E6ED",
+        "purple": "#A8B5C8",
+        "cyan": "#83C3DA",
+        "green": "#A5C7B4",
+        "orange": "#E1B99C",
+        "yellow": "#E8D6A8",
+        "red": "#E4B0B4",
+        "text": "#F1F3F6",
+        "muted": "#B8C1CE"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#101114",
+        "#1E2025",
+        "#33373F",
+        "#E2E6ED",
+        "#A8B5C8",
+        "#83C3DA",
+        "#A5C7B4",
+        "#E4B0B4"
+      ]
+    },
+    {
+      "id": "ivory-noir",
+      "name": "Ivory Noir",
+      "desc": "Marfim sobre preto",
+      "colors": {
+        "bg": "#0C0B09",
+        "surface": "#1B1915",
+        "subtle": "#302C24",
+        "accent": "#F4EBD8",
+        "purple": "#D3C4A9",
+        "cyan": "#BCA88A",
+        "green": "#9BAE98",
+        "orange": "#CF927B",
+        "yellow": "#D3C4A9",
+        "red": "#E49A91",
+        "text": "#F4EBD8",
+        "muted": "#C6BCA8"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#0C0B09",
+        "#1B1915",
+        "#302C24",
+        "#F4EBD8",
+        "#D3C4A9",
+        "#BCA88A",
+        "#9BAE98",
+        "#CF927B"
+      ]
+    },
+    {
+      "id": "cognac",
+      "name": "Cognac",
+      "desc": "Couro e conhaque",
+      "colors": {
+        "bg": "#160D08",
+        "surface": "#291A11",
+        "subtle": "#41291C",
+        "accent": "#D99A5B",
+        "purple": "#E9BA8C",
+        "cyan": "#A8806A",
+        "green": "#9EBAAA",
+        "orange": "#E9BA8C",
+        "yellow": "#E7D3B7",
+        "red": "#E59186",
+        "text": "#F7E5D0",
+        "muted": "#C9AF99"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral",
+      "reference": [
+        "#160D08",
+        "#291A11",
+        "#41291C",
+        "#D99A5B",
+        "#E9BA8C",
+        "#A8806A",
+        "#9EBAAA",
+        "#E7D3B7"
+      ]
+    }
+  ]
+}
