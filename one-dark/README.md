@@ -1,9 +1,11 @@
 # One Dark
 
-Neutralidade técnica e sintaxe colorida. Abra `index.html` ou `palette.html` diretamente no navegador. Selecione a variante, edite os tokens e use **Baixar HTML interativo** para compartilhar uma página autocontida que conserva o tema e o editor. CSS e JSON também estão disponíveis. Os tokens da interface são adaptações de cores Base16; não são um port oficial do tema. O JSON registra a correspondência e os valores Base16 originais.
+Neutralidade técnica e sintaxe colorida. Editor offline (`index.html` ou `palette.html`): selecione Light ou Dark, edite os tokens e exporte CSS, JSON ou HTML interativo autocontido. As variantes derivadas e os ports Base16 não são versões oficiais dos projetos.
 
-| Variante | Autor / fonte |
-|---|---|
-| One Dark | [Lalit Magant (http://github.com/tilal6991)](https://github.com/tinted-theming/schemes/blob/6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6/base16/onedark.yaml) |
+| Variante | Modo | Fonte |
+|---|---|---|
+| One Dark | dark | [Lalit Magant (http://github.com/tilal6991)](https://github.com/tinted-theming/schemes/blob/6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6/base16/onedark.yaml) |
+| One Light | light | [Daniel Pfeifer](https://github.com/tinted-theming/schemes/blob/6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6/base16/one-light.yaml) |
+| OneDark Dark (derivado) | dark | [olimorris](https://github.com/tinted-theming/schemes/blob/6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6/base16/onedark-dark.yaml) |
 
-Fonte versionada: [Tinted Theming / schemes](https://github.com/tinted-theming/schemes/tree/6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6). Licença MIT: [aviso](../third-party/tinted-theming-LICENSE.txt), também incorporado nos HTMLs para acompanhar os exports.
+Base16: [Tinted Theming, revisão fixada](https://github.com/tinted-theming/schemes/tree/6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6); [licença MIT](../third-party/tinted-theming-LICENSE.txt).

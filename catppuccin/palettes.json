@@ -165,6 +165,60 @@
         "text": "base05",
         "muted": "base04"
       }
+    },
+    {
+      "id": "catppuccin-latte",
+      "name": "Latte",
+      "author": "https://github.com/catppuccin/catppuccin",
+      "desc": "Pastéis e contraste confortável",
+      "colors": {
+        "bg": "#EFF1F5",
+        "surface": "#E6E9EF",
+        "subtle": "#CCD0DA",
+        "accent": "#1E66F5",
+        "purple": "#8839EF",
+        "cyan": "#179299",
+        "green": "#40A02B",
+        "orange": "#FE640B",
+        "yellow": "#DF8E1D",
+        "red": "#D20F39",
+        "text": "#4C4F69",
+        "muted": "#4C4F69"
+      },
+      "mode": "light",
+      "source": "https://github.com/tinted-theming/schemes/blob/6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6/base16/catppuccin-latte.yaml",
+      "base16": {
+        "base00": "#EFF1F5",
+        "base01": "#E6E9EF",
+        "base02": "#CCD0DA",
+        "base03": "#BCC0CC",
+        "base04": "#ACB0BE",
+        "base05": "#4C4F69",
+        "base06": "#DC8A78",
+        "base07": "#7287FD",
+        "base08": "#D20F39",
+        "base09": "#FE640B",
+        "base0A": "#DF8E1D",
+        "base0B": "#40A02B",
+        "base0C": "#179299",
+        "base0D": "#1E66F5",
+        "base0E": "#8839EF",
+        "base0F": "#DD7878"
+      },
+      "roleMap": {
+        "bg": "base00",
+        "surface": "base01",
+        "subtle": "base02",
+        "accent": "base0D",
+        "purple": "base0E",
+        "cyan": "base0C",
+        "green": "base0B",
+        "orange": "base09",
+        "yellow": "base0A",
+        "red": "base08",
+        "text": "base05",
+        "muted": "base05"
+      }
     }
   ]
 }

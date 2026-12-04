@@ -111,6 +111,60 @@
         "text": "base05",
         "muted": "base04"
       }
+    },
+    {
+      "id": "rose-pine-dawn",
+      "name": "Dawn",
+      "author": "Emilia Dunfelt",
+      "desc": "Rosas antigos e púrpuras suaves",
+      "colors": {
+        "bg": "#FAF4ED",
+        "surface": "#FFFAF3",
+        "subtle": "#F2E9DE",
+        "accent": "#D7827E",
+        "purple": "#907AA9",
+        "cyan": "#286983",
+        "green": "#56949F",
+        "orange": "#EA9D34",
+        "yellow": "#EA9D34",
+        "red": "#B4637A",
+        "text": "#575279",
+        "muted": "#575279"
+      },
+      "mode": "light",
+      "source": "https://github.com/tinted-theming/schemes/blob/6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6/base16/rose-pine-dawn.yaml",
+      "base16": {
+        "base00": "#FAF4ED",
+        "base01": "#FFFAF3",
+        "base02": "#F2E9DE",
+        "base03": "#9893A5",
+        "base04": "#797593",
+        "base05": "#575279",
+        "base06": "#575279",
+        "base07": "#CECACD",
+        "base08": "#B4637A",
+        "base09": "#EA9D34",
+        "base0A": "#D7827E",
+        "base0B": "#286983",
+        "base0C": "#56949F",
+        "base0D": "#907AA9",
+        "base0E": "#EA9D34",
+        "base0F": "#CECACD"
+      },
+      "roleMap": {
+        "bg": "base00",
+        "surface": "base01",
+        "subtle": "base02",
+        "accent": "base0A",
+        "purple": "base0D",
+        "cyan": "base0B",
+        "green": "base0C",
+        "orange": "base09",
+        "yellow": "base09",
+        "red": "base08",
+        "text": "base05",
+        "muted": "base05"
+      }
     }
   ]
 }

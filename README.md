@@ -20,18 +20,22 @@ Editor visual dedicado, hexadecimal editável, comparação, contraste, cópia e
 
 ## Coleções clássicas — Base16
 
-- [Nord](nord/index.html) — 1 variante(s); [editor](nord/palette.html), [JSON](nord/palettes.json).
-- [Catppuccin](catppuccin/index.html) — 3 variante(s); [editor](catppuccin/palette.html), [JSON](catppuccin/palettes.json).
-- [Tokyo Night](tokyo-night/index.html) — 3 variante(s); [editor](tokyo-night/palette.html), [JSON](tokyo-night/palettes.json).
-- [Gruvbox](gruvbox/index.html) — 3 variante(s); [editor](gruvbox/palette.html), [JSON](gruvbox/palettes.json).
-- [Kanagawa](kanagawa/index.html) — 2 variante(s); [editor](kanagawa/palette.html), [JSON](kanagawa/palettes.json).
-- [Rosé Pine](rose-pine/index.html) — 2 variante(s); [editor](rose-pine/palette.html), [JSON](rose-pine/palettes.json).
-- [Everforest](everforest/index.html) — 3 variante(s); [editor](everforest/palette.html), [JSON](everforest/palettes.json).
-- [Solarized](solarized/index.html) — 1 variante(s); [editor](solarized/palette.html), [JSON](solarized/palettes.json).
-- [One Dark](one-dark/index.html) — 1 variante(s); [editor](one-dark/palette.html), [JSON](one-dark/palettes.json).
+- [Nord](nord/index.html) — 3 variante(s); [editor](nord/palette.html), [JSON](nord/palettes.json).
+- [Catppuccin](catppuccin/index.html) — 4 variante(s); [editor](catppuccin/palette.html), [JSON](catppuccin/palettes.json).
+- [Tokyo Night](tokyo-night/index.html) — 7 variante(s); [editor](tokyo-night/palette.html), [JSON](tokyo-night/palettes.json).
+- [Gruvbox](gruvbox/index.html) — 16 variante(s); [editor](gruvbox/palette.html), [JSON](gruvbox/palettes.json).
+- [Kanagawa](kanagawa/index.html) — 3 variante(s); [editor](kanagawa/palette.html), [JSON](kanagawa/palettes.json).
+- [Rosé Pine](rose-pine/index.html) — 3 variante(s); [editor](rose-pine/palette.html), [JSON](rose-pine/palettes.json).
+- [Everforest](everforest/index.html) — 6 variante(s); [editor](everforest/palette.html), [JSON](everforest/palettes.json).
+- [Solarized](solarized/index.html) — 2 variante(s); [editor](solarized/palette.html), [JSON](solarized/palettes.json).
+- [One Dark](one-dark/index.html) — 3 variante(s); [editor](one-dark/palette.html), [JSON](one-dark/palettes.json).
 - [Monokai](monokai/index.html) — 1 variante(s); [editor](monokai/palette.html), [JSON](monokai/palettes.json).
-- [Ayu](ayu/index.html) — 2 variante(s); [editor](ayu/palette.html), [JSON](ayu/palettes.json).
-- [GitHub](github/index.html) — 3 variante(s); [editor](github/palette.html), [JSON](github/palettes.json).
-- [Material](material/index.html) — 3 variante(s); [editor](material/palette.html), [JSON](material/palettes.json).
+- [Ayu](ayu/index.html) — 3 variante(s); [editor](ayu/palette.html), [JSON](ayu/palettes.json).
+- [GitHub](github/index.html) — 7 variante(s); [editor](github/palette.html), [JSON](github/palettes.json).
+- [Material](material/index.html) — 7 variante(s); [editor](material/palette.html), [JSON](material/palettes.json).
 
 As cores vêm de [Tinted Theming / schemes](https://github.com/tinted-theming/schemes/tree/6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6), com atribuição por variante e licença MIT em `third-party/tinted-theming-LICENSE.txt`. A aplicação dos tokens ao dashboard é autoral, não um port oficial. Cada HTML inclui o mesmo painel lateral de duas colunas e exportação CSS/JSON/HTML autocontido. O HTML compartilhado pode ser reaberto e editado sem internet.
+
+## Expansão Light / Dark
+
+As famílias clássicas agora incluem variantes claras, terminais e derivados Base16 identificados, com fontes individuais nos catálogos. Lotus usa a paleta pública Kanagawa; Material Deep Ocean e Forest usam a documentação de cores Material Theme UI. Todos mantêm o exportador HTML offline. Monokai original permanece sem novas variantes nesta revisão.
