@@ -1,0 +1,182 @@
+{
+  "family": "Futuristic",
+  "origin": "Palettes — coleção autoral",
+  "themes": [
+    {
+      "id": "synthwave",
+      "name": "Synthwave",
+      "desc": "Neon dos anos 1980",
+      "colors": {
+        "bg": "#160C29",
+        "surface": "#24143E",
+        "subtle": "#392052",
+        "accent": "#FF2E97",
+        "purple": "#B967FF",
+        "cyan": "#00F0FF",
+        "green": "#05FFA1",
+        "orange": "#FF9859",
+        "yellow": "#FFD319",
+        "red": "#FF5370",
+        "text": "#F8E9FF",
+        "muted": "#C3AFDE"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral"
+    },
+    {
+      "id": "tron",
+      "name": "TRON",
+      "desc": "Circuitos luminosos",
+      "colors": {
+        "bg": "#02080E",
+        "surface": "#081522",
+        "subtle": "#10293A",
+        "accent": "#00E5FF",
+        "purple": "#0088FF",
+        "cyan": "#79F8FF",
+        "green": "#44E5A5",
+        "orange": "#FF9D48",
+        "yellow": "#F7B32B",
+        "red": "#FF4050",
+        "text": "#E4F8FF",
+        "muted": "#9DBDD0"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral"
+    },
+    {
+      "id": "matrix",
+      "name": "Matrix",
+      "desc": "Fósforo verde",
+      "colors": {
+        "bg": "#000500",
+        "surface": "#061406",
+        "subtle": "#103010",
+        "accent": "#00FF41",
+        "purple": "#87D98E",
+        "cyan": "#A8FFB8",
+        "green": "#39FF14",
+        "orange": "#FFAB55",
+        "yellow": "#E4F97E",
+        "red": "#FF4747",
+        "text": "#E0FFE5",
+        "muted": "#83C99A"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral"
+    },
+    {
+      "id": "vaporwave",
+      "name": "Vaporwave",
+      "desc": "Magenta e turquesa",
+      "colors": {
+        "bg": "#130D23",
+        "surface": "#241634",
+        "subtle": "#39234D",
+        "accent": "#FF71CE",
+        "purple": "#B967FF",
+        "cyan": "#01CDFE",
+        "green": "#05FFA1",
+        "orange": "#FFAC8A",
+        "yellow": "#FFE66D",
+        "red": "#FF6688",
+        "text": "#F9E8FF",
+        "muted": "#C6AFD8"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral"
+    },
+    {
+      "id": "retro-terminal",
+      "name": "Retro Terminal",
+      "desc": "Monitor de fósforo âmbar",
+      "colors": {
+        "bg": "#080602",
+        "surface": "#181106",
+        "subtle": "#2E210C",
+        "accent": "#FFB000",
+        "purple": "#B77B25",
+        "cyan": "#E5B97B",
+        "green": "#B5D788",
+        "orange": "#FF9952",
+        "yellow": "#FFCC66",
+        "red": "#FF6840",
+        "text": "#FFE4AD",
+        "muted": "#D5B17B"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral"
+    },
+    {
+      "id": "space-odyssey",
+      "name": "Space Odyssey",
+      "desc": "Espaço profundo",
+      "colors": {
+        "bg": "#050610",
+        "surface": "#111326",
+        "subtle": "#20233D",
+        "accent": "#8B9DFF",
+        "purple": "#CB9CFF",
+        "cyan": "#66FCF1",
+        "green": "#8BE5AB",
+        "orange": "#FFA178",
+        "yellow": "#FFE09A",
+        "red": "#FF719A",
+        "text": "#E6E8FF",
+        "muted": "#A9B0D4"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral"
+    },
+    {
+      "id": "quantum",
+      "name": "Quantum",
+      "desc": "Computação quântica",
+      "colors": {
+        "bg": "#08071A",
+        "surface": "#14132C",
+        "subtle": "#242344",
+        "accent": "#AD7BFF",
+        "purple": "#F45BBA",
+        "cyan": "#4DFFFF",
+        "green": "#61F5A6",
+        "orange": "#FF9A63",
+        "yellow": "#FFE07A",
+        "red": "#FF6587",
+        "text": "#F1E8FF",
+        "muted": "#B9B0DC"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral"
+    },
+    {
+      "id": "neon-tokyo",
+      "name": "Neon Tokyo",
+      "desc": "Noite metropolitana",
+      "colors": {
+        "bg": "#080A15",
+        "surface": "#14182C",
+        "subtle": "#242A47",
+        "accent": "#FF287B",
+        "purple": "#5A7DFF",
+        "cyan": "#36F1CD",
+        "green": "#69F5A6",
+        "orange": "#FFA16B",
+        "yellow": "#FFD166",
+        "red": "#FF5368",
+        "text": "#F6E9FF",
+        "muted": "#B6BBD9"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral"
+    }
+  ]
+}

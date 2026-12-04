@@ -1,0 +1,182 @@
+{
+  "family": "Industrial",
+  "origin": "Palettes — coleção autoral",
+  "themes": [
+    {
+      "id": "titanium",
+      "name": "Titanium",
+      "desc": "Titânio e azul metálico",
+      "colors": {
+        "bg": "#0D1014",
+        "surface": "#191F27",
+        "subtle": "#2A3542",
+        "accent": "#8FAAC7",
+        "purple": "#B4A1D8",
+        "cyan": "#59D5F8",
+        "green": "#74D9A7",
+        "orange": "#E9AD75",
+        "yellow": "#F2D184",
+        "red": "#F26D78",
+        "text": "#E6EEF5",
+        "muted": "#A6B3C3"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral"
+    },
+    {
+      "id": "carbon-fiber",
+      "name": "Carbon Fiber",
+      "desc": "Carbono e grafite",
+      "colors": {
+        "bg": "#080808",
+        "surface": "#141414",
+        "subtle": "#242424",
+        "accent": "#D4D4D8",
+        "purple": "#B8A3E2",
+        "cyan": "#38BDF8",
+        "green": "#4ADE80",
+        "orange": "#FBA66B",
+        "yellow": "#FACC15",
+        "red": "#FB7185",
+        "text": "#F4F4F5",
+        "muted": "#A1A1AA"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral"
+    },
+    {
+      "id": "industrial-amber",
+      "name": "Industrial Amber",
+      "desc": "Terminais industriais",
+      "colors": {
+        "bg": "#100E08",
+        "surface": "#1E1A11",
+        "subtle": "#332A19",
+        "accent": "#FFBF00",
+        "purple": "#C6A0D5",
+        "cyan": "#82C6C6",
+        "green": "#A3BE8C",
+        "orange": "#E8A04A",
+        "yellow": "#FFE08A",
+        "red": "#FF6347",
+        "text": "#F5E9CC",
+        "muted": "#C3B390"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral"
+    },
+    {
+      "id": "nuclear",
+      "name": "Nuclear",
+      "desc": "Preto e verde radioativo",
+      "colors": {
+        "bg": "#050906",
+        "surface": "#101B12",
+        "subtle": "#1C3020",
+        "accent": "#BAFF29",
+        "purple": "#B7A1FF",
+        "cyan": "#A0DFFF",
+        "green": "#00E5A0",
+        "orange": "#FF9D42",
+        "yellow": "#E5F96B",
+        "red": "#FF5050",
+        "text": "#E5F8E6",
+        "muted": "#A2BCA7"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral"
+    },
+    {
+      "id": "military",
+      "name": "Military",
+      "desc": "Oliva e areia",
+      "colors": {
+        "bg": "#11140D",
+        "surface": "#20251A",
+        "subtle": "#343C28",
+        "accent": "#C7D49B",
+        "purple": "#B8A4BF",
+        "cyan": "#8BBFC0",
+        "green": "#A3B18A",
+        "orange": "#DDB892",
+        "yellow": "#E5D59A",
+        "red": "#DE7862",
+        "text": "#E8E8D8",
+        "muted": "#B9BEA7"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral"
+    },
+    {
+      "id": "graphene",
+      "name": "Graphene",
+      "desc": "Preto azulado e prata",
+      "colors": {
+        "bg": "#070B10",
+        "surface": "#111923",
+        "subtle": "#1D2A38",
+        "accent": "#D0E4F2",
+        "purple": "#A9A0F5",
+        "cyan": "#479FFF",
+        "green": "#54E4BC",
+        "orange": "#FFA56E",
+        "yellow": "#F5D47C",
+        "red": "#FF667C",
+        "text": "#E4EFF8",
+        "muted": "#9FB2C4"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral"
+    },
+    {
+      "id": "command-center",
+      "name": "Command Center",
+      "desc": "Centro de operações",
+      "colors": {
+        "bg": "#050C16",
+        "surface": "#0C1929",
+        "subtle": "#15283E",
+        "accent": "#00BFFF",
+        "purple": "#648BFF",
+        "cyan": "#66E5F7",
+        "green": "#00E5A0",
+        "orange": "#FFA25F",
+        "yellow": "#FFD166",
+        "red": "#FF4757",
+        "text": "#E7F2FF",
+        "muted": "#A0B9D3"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral"
+    },
+    {
+      "id": "black-and-gold",
+      "name": "Black & Gold",
+      "desc": "Preto e dourado premium",
+      "colors": {
+        "bg": "#080808",
+        "surface": "#151310",
+        "subtle": "#2B2519",
+        "accent": "#E9C46A",
+        "purple": "#BDA4DB",
+        "cyan": "#7AC7B5",
+        "green": "#9CCF91",
+        "orange": "#C49B48",
+        "yellow": "#FFE09A",
+        "red": "#E86B65",
+        "text": "#F6EBD6",
+        "muted": "#C1B59F"
+      },
+      "mode": "dark",
+      "source": null,
+      "origin": "Palettes — coleção autoral"
+    }
+  ]
+}

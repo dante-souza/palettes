@@ -39,3 +39,10 @@ As cores vêm de [Tinted Theming / schemes](https://github.com/tinted-theming/sc
 ## Expansão Light / Dark
 
 As famílias clássicas agora incluem variantes claras, terminais e derivados Base16 identificados, com fontes individuais nos catálogos. Lotus usa a paleta pública Kanagawa; Material Deep Ocean e Forest usam a documentação de cores Material Theme UI. Todos mantêm o exportador HTML offline. Monokai original permanece sem novas variantes nesta revisão.
+
+## Coleções autorais
+
+- [Industrial](industrial/index.html) — 8 temas; [editor](industrial/palette.html), [JSON](industrial/palettes.json).
+- [Futuristic](futuristic/index.html) — 8 temas; [editor](futuristic/palette.html), [JSON](futuristic/palettes.json).
+
+As duas coleções possuem o padrão de painel lateral e exportações CSS/JSON/HTML interativo. Os tons iniciais foram complementados por tokens semânticos e de texto. Catálogo total: 104 temas, 17 famílias e 18 editores (Vivo possui Light e Dark separados).
