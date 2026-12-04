@@ -1,0 +1,62 @@
+{
+  "family": "Monokai",
+  "source": "tinted-theming/schemes",
+  "sourceRevision": "6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6",
+  "license": "MIT",
+  "themes": [
+    {
+      "id": "monokai",
+      "name": "Monokai",
+      "author": "Wimer Hazenberg (http://www.monokai.nl)",
+      "desc": "Cores saturadas e contraste clássico",
+      "colors": {
+        "bg": "#272822",
+        "surface": "#383830",
+        "subtle": "#49483E",
+        "accent": "#66D9EF",
+        "purple": "#AE81FF",
+        "cyan": "#A1EFE4",
+        "green": "#A6E22E",
+        "orange": "#FD971F",
+        "yellow": "#F4BF75",
+        "red": "#F92672",
+        "text": "#F8F8F2",
+        "muted": "#A59F85"
+      },
+      "mode": "dark",
+      "source": "https://github.com/tinted-theming/schemes/blob/6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6/base16/monokai.yaml",
+      "base16": {
+        "base00": "#272822",
+        "base01": "#383830",
+        "base02": "#49483E",
+        "base03": "#75715E",
+        "base04": "#A59F85",
+        "base05": "#F8F8F2",
+        "base06": "#F5F4F1",
+        "base07": "#F9F8F5",
+        "base08": "#F92672",
+        "base09": "#FD971F",
+        "base0A": "#F4BF75",
+        "base0B": "#A6E22E",
+        "base0C": "#A1EFE4",
+        "base0D": "#66D9EF",
+        "base0E": "#AE81FF",
+        "base0F": "#CC6633"
+      },
+      "roleMap": {
+        "bg": "base00",
+        "surface": "base01",
+        "subtle": "base02",
+        "accent": "base0D",
+        "purple": "base0E",
+        "cyan": "base0C",
+        "green": "base0B",
+        "orange": "base09",
+        "yellow": "base0A",
+        "red": "base08",
+        "text": "base05",
+        "muted": "base04"
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "family": "Solarized",
+  "source": "tinted-theming/schemes",
+  "sourceRevision": "6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6",
+  "license": "MIT",
+  "themes": [
+    {
+      "id": "solarized-dark",
+      "name": "Dark",
+      "author": "Ethan Schoonover (modified by aramisgithub)",
+      "desc": "Azul petróleo e contraste controlado",
+      "colors": {
+        "bg": "#002B36",
+        "surface": "#073642",
+        "subtle": "#586E75",
+        "accent": "#268BD2",
+        "purple": "#6C71C4",
+        "cyan": "#2AA198",
+        "green": "#859900",
+        "orange": "#CB4B16",
+        "yellow": "#B58900",
+        "red": "#DC322F",
+        "text": "#93A1A1",
+        "muted": "#839496"
+      },
+      "mode": "dark",
+      "source": "https://github.com/tinted-theming/schemes/blob/6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6/base16/solarized-dark.yaml",
+      "base16": {
+        "base00": "#002B36",
+        "base01": "#073642",
+        "base02": "#586E75",
+        "base03": "#657B83",
+        "base04": "#839496",
+        "base05": "#93A1A1",
+        "base06": "#EEE8D5",
+        "base07": "#FDF6E3",
+        "base08": "#DC322F",
+        "base09": "#CB4B16",
+        "base0A": "#B58900",
+        "base0B": "#859900",
+        "base0C": "#2AA198",
+        "base0D": "#268BD2",
+        "base0E": "#6C71C4",
+        "base0F": "#D33682"
+      },
+      "roleMap": {
+        "bg": "base00",
+        "surface": "base01",
+        "subtle": "base02",
+        "accent": "base0D",
+        "purple": "base0E",
+        "cyan": "base0C",
+        "green": "base0B",
+        "orange": "base09",
+        "yellow": "base0A",
+        "red": "base08",
+        "text": "base05",
+        "muted": "base04"
+      }
+    }
+  ]
+}

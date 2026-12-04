@@ -1,0 +1,62 @@
+{
+  "family": "Nord",
+  "source": "tinted-theming/schemes",
+  "sourceRevision": "6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6",
+  "license": "MIT",
+  "themes": [
+    {
+      "id": "nord",
+      "name": "Nord",
+      "author": "arcticicestudio",
+      "desc": "Tons árticos e azuis minerais",
+      "colors": {
+        "bg": "#2E3440",
+        "surface": "#3B4252",
+        "subtle": "#434C5E",
+        "accent": "#81A1C1",
+        "purple": "#B48EAD",
+        "cyan": "#88C0D0",
+        "green": "#A3BE8C",
+        "orange": "#D08770",
+        "yellow": "#EBCB8B",
+        "red": "#BF616A",
+        "text": "#E5E9F0",
+        "muted": "#D8DEE9"
+      },
+      "mode": "dark",
+      "source": "https://github.com/tinted-theming/schemes/blob/6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6/base16/nord.yaml",
+      "base16": {
+        "base00": "#2E3440",
+        "base01": "#3B4252",
+        "base02": "#434C5E",
+        "base03": "#4C566A",
+        "base04": "#D8DEE9",
+        "base05": "#E5E9F0",
+        "base06": "#ECEFF4",
+        "base07": "#8FBCBB",
+        "base08": "#BF616A",
+        "base09": "#D08770",
+        "base0A": "#EBCB8B",
+        "base0B": "#A3BE8C",
+        "base0C": "#88C0D0",
+        "base0D": "#81A1C1",
+        "base0E": "#B48EAD",
+        "base0F": "#5E81AC"
+      },
+      "roleMap": {
+        "bg": "base00",
+        "surface": "base01",
+        "subtle": "base02",
+        "accent": "base0D",
+        "purple": "base0E",
+        "cyan": "base0C",
+        "green": "base0B",
+        "orange": "base09",
+        "yellow": "base0A",
+        "red": "base08",
+        "text": "base05",
+        "muted": "base04"
+      }
+    }
+  ]
+}

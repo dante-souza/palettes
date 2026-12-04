@@ -1,0 +1,62 @@
+{
+  "family": "One Dark",
+  "source": "tinted-theming/schemes",
+  "sourceRevision": "6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6",
+  "license": "MIT",
+  "themes": [
+    {
+      "id": "onedark",
+      "name": "One Dark",
+      "author": "Lalit Magant (http://github.com/tilal6991)",
+      "desc": "Neutralidade técnica e sintaxe colorida",
+      "colors": {
+        "bg": "#282C34",
+        "surface": "#353B45",
+        "subtle": "#3E4451",
+        "accent": "#61AFEF",
+        "purple": "#C678DD",
+        "cyan": "#56B6C2",
+        "green": "#98C379",
+        "orange": "#D19A66",
+        "yellow": "#E5C07B",
+        "red": "#E06C75",
+        "text": "#ABB2BF",
+        "muted": "#565C64"
+      },
+      "mode": "dark",
+      "source": "https://github.com/tinted-theming/schemes/blob/6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6/base16/onedark.yaml",
+      "base16": {
+        "base00": "#282C34",
+        "base01": "#353B45",
+        "base02": "#3E4451",
+        "base03": "#545862",
+        "base04": "#565C64",
+        "base05": "#ABB2BF",
+        "base06": "#B6BDCA",
+        "base07": "#C8CCD4",
+        "base08": "#E06C75",
+        "base09": "#D19A66",
+        "base0A": "#E5C07B",
+        "base0B": "#98C379",
+        "base0C": "#56B6C2",
+        "base0D": "#61AFEF",
+        "base0E": "#C678DD",
+        "base0F": "#BE5046"
+      },
+      "roleMap": {
+        "bg": "base00",
+        "surface": "base01",
+        "subtle": "base02",
+        "accent": "base0D",
+        "purple": "base0E",
+        "cyan": "base0C",
+        "green": "base0B",
+        "orange": "base09",
+        "yellow": "base0A",
+        "red": "base08",
+        "text": "base05",
+        "muted": "base04"
+      }
+    }
+  ]
+}
