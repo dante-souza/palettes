@@ -1,0 +1,325 @@
+[
+  {
+    "id": "original",
+    "name": "Original",
+    "desc": "Clássico Dracula",
+    "colors": {
+      "bg": "#282A36",
+      "surface": "#343746",
+      "subtle": "#44475A",
+      "accent": "#FF79C6",
+      "purple": "#BD93F9",
+      "cyan": "#8BE9FD",
+      "green": "#50FA7B",
+      "orange": "#FFB86C",
+      "yellow": "#F1FA8C",
+      "red": "#FF5555"
+    }
+  },
+  {
+    "id": "abyss",
+    "name": "Abyss",
+    "desc": "Azul profundo",
+    "colors": {
+      "bg": "#0D1117",
+      "surface": "#161B22",
+      "subtle": "#222C3B",
+      "accent": "#6294EF",
+      "purple": "#B39DFF",
+      "cyan": "#67E8F9",
+      "green": "#50FA7B",
+      "orange": "#FFB86C",
+      "yellow": "#F1FA8C",
+      "red": "#FF626F"
+    }
+  },
+  {
+    "id": "amoled",
+    "name": "AMOLED",
+    "desc": "Preto absoluto e verde ácido",
+    "colors": {
+      "bg": "#000000",
+      "surface": "#101010",
+      "subtle": "#1B1B1B",
+      "accent": "#A3FF12",
+      "purple": "#BD93F9",
+      "cyan": "#67E8F9",
+      "green": "#50FA7B",
+      "orange": "#FFB86C",
+      "yellow": "#F1FA8C",
+      "red": "#FF5555"
+    }
+  },
+  {
+    "id": "cyberpunk",
+    "name": "Cyberpunk",
+    "desc": "Neon magenta e violeta",
+    "colors": {
+      "bg": "#0D0717",
+      "surface": "#190F25",
+      "subtle": "#29163D",
+      "accent": "#F72BDB",
+      "purple": "#B77AFF",
+      "cyan": "#00F5FF",
+      "green": "#50FA7B",
+      "orange": "#FF9D55",
+      "yellow": "#F5FF70",
+      "red": "#FF4C66"
+    }
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian",
+    "desc": "Grafite e rosa intenso",
+    "colors": {
+      "bg": "#101012",
+      "surface": "#1B1B20",
+      "subtle": "#292932",
+      "accent": "#F45C98",
+      "purple": "#BD93F9",
+      "cyan": "#67E8F9",
+      "green": "#50FA7B",
+      "orange": "#FFB86C",
+      "yellow": "#F1FA8C",
+      "red": "#FF5555"
+    }
+  },
+  {
+    "id": "midnight",
+    "name": "Midnight",
+    "desc": "Azul noturno e magenta",
+    "colors": {
+      "bg": "#080F1C",
+      "surface": "#101B2B",
+      "subtle": "#1A2B42",
+      "accent": "#E34BBE",
+      "purple": "#BD93F9",
+      "cyan": "#67E8F9",
+      "green": "#50FA7B",
+      "orange": "#FFB86C",
+      "yellow": "#F1FA8C",
+      "red": "#FF5555"
+    }
+  },
+  {
+    "id": "crimson",
+    "name": "Crimson",
+    "desc": "Sombras vinho e rosa vívido",
+    "colors": {
+      "bg": "#10070E",
+      "surface": "#1E101C",
+      "subtle": "#2A1627",
+      "accent": "#FF4DA6",
+      "purple": "#BD93F9",
+      "cyan": "#67E8F9",
+      "green": "#50FA7B",
+      "orange": "#FFB86C",
+      "yellow": "#F1FA8C",
+      "red": "#FF5555"
+    }
+  },
+  {
+    "id": "blood-moon",
+    "name": "Blood Moon",
+    "desc": "Vermelho intenso e preto sanguíneo",
+    "colors": {
+      "bg": "#100507",
+      "surface": "#1D0B10",
+      "subtle": "#32121B",
+      "accent": "#FF365E",
+      "purple": "#C792EA",
+      "cyan": "#76E4F7",
+      "green": "#50FA7B",
+      "orange": "#FF9955",
+      "yellow": "#FFE38A",
+      "red": "#FF5555"
+    }
+  },
+  {
+    "id": "deep-ocean",
+    "name": "Deep Ocean",
+    "desc": "Azul petróleo e turquesa",
+    "colors": {
+      "bg": "#040D13",
+      "surface": "#091B26",
+      "subtle": "#102C3A",
+      "accent": "#20E3D2",
+      "purple": "#A5A0FF",
+      "cyan": "#50CFFF",
+      "green": "#52F5A2",
+      "orange": "#FFB86C",
+      "yellow": "#F0F99A",
+      "red": "#FF5477"
+    }
+  },
+  {
+    "id": "ultraviolet",
+    "name": "Ultraviolet",
+    "desc": "Violeta elétrico e magenta",
+    "colors": {
+      "bg": "#0B0516",
+      "surface": "#170D27",
+      "subtle": "#28163F",
+      "accent": "#B66CFF",
+      "purple": "#E59CFF",
+      "cyan": "#66E8FF",
+      "green": "#69FFA4",
+      "orange": "#FFA96B",
+      "yellow": "#F5F78B",
+      "red": "#FF477E"
+    }
+  },
+  {
+    "id": "ember",
+    "name": "Ember",
+    "desc": "Carvão, brasas e laranja",
+    "colors": {
+      "bg": "#100906",
+      "surface": "#21120C",
+      "subtle": "#362018",
+      "accent": "#FF8038",
+      "purple": "#C9A0FF",
+      "cyan": "#65DDE8",
+      "green": "#7AF59A",
+      "orange": "#FFB45E",
+      "yellow": "#FFE580",
+      "red": "#FF4B4B"
+    }
+  },
+  {
+    "id": "glacier",
+    "name": "Glacier",
+    "desc": "Azul glacial e branco polar",
+    "colors": {
+      "bg": "#060D17",
+      "surface": "#0D1928",
+      "subtle": "#182B3F",
+      "accent": "#82CFFF",
+      "purple": "#B5B3FF",
+      "cyan": "#75F5FF",
+      "green": "#72EBC1",
+      "orange": "#FFBE88",
+      "yellow": "#EAF99D",
+      "red": "#FF6B87"
+    }
+  },
+  {
+    "id": "venom",
+    "name": "Venom",
+    "desc": "Verde esmeralda e sombras orgânicas",
+    "colors": {
+      "bg": "#030E0A",
+      "surface": "#0A1C14",
+      "subtle": "#133126",
+      "accent": "#00F59A",
+      "purple": "#BE95FF",
+      "cyan": "#4DE8D8",
+      "green": "#70FF7D",
+      "orange": "#FFAE62",
+      "yellow": "#DAFA78",
+      "red": "#FF5577"
+    }
+  },
+  {
+    "id": "eclipse",
+    "name": "Eclipse",
+    "desc": "Preto mineral e ouro solar",
+    "colors": {
+      "bg": "#090909",
+      "surface": "#171614",
+      "subtle": "#2A261D",
+      "accent": "#FFD166",
+      "purple": "#C9A6FA",
+      "cyan": "#71DEE9",
+      "green": "#75EFA0",
+      "orange": "#FF9E55",
+      "yellow": "#FFF099",
+      "red": "#FF595E"
+    }
+  },
+  {
+    "id": "phantom",
+    "name": "Phantom",
+    "desc": "Grafite e prata",
+    "colors": {
+      "bg": "#090B0E",
+      "surface": "#15191F",
+      "subtle": "#252C36",
+      "accent": "#D6E0EF",
+      "purple": "#AEA3CE",
+      "cyan": "#8BCBD9",
+      "green": "#82D8B0",
+      "orange": "#DDB18A",
+      "yellow": "#DED89E",
+      "red": "#F27B8A"
+    }
+  },
+  {
+    "id": "royal",
+    "name": "Royal",
+    "desc": "Púrpura imperial e dourado",
+    "colors": {
+      "bg": "#100819",
+      "surface": "#1D102D",
+      "subtle": "#321B46",
+      "accent": "#D8A7FF",
+      "purple": "#A98AFF",
+      "cyan": "#71DFEF",
+      "green": "#69F5A0",
+      "orange": "#FFBE63",
+      "yellow": "#FFD970",
+      "red": "#FF557D"
+    }
+  },
+  {
+    "id": "abyssal-red",
+    "name": "Abyssal Red",
+    "desc": "Azul abissal e escarlate",
+    "colors": {
+      "bg": "#050914",
+      "surface": "#0D1525",
+      "subtle": "#19273C",
+      "accent": "#FF416C",
+      "purple": "#9B9CFF",
+      "cyan": "#55CFFF",
+      "green": "#46F5A2",
+      "orange": "#FFA662",
+      "yellow": "#F5EC88",
+      "red": "#FF5555"
+    }
+  },
+  {
+    "id": "aurora",
+    "name": "Aurora",
+    "desc": "Verde boreal, azul e violeta",
+    "colors": {
+      "bg": "#060D15",
+      "surface": "#0D1C28",
+      "subtle": "#182D3C",
+      "accent": "#64FFDA",
+      "purple": "#C58CFF",
+      "cyan": "#69CAFF",
+      "green": "#69FA91",
+      "orange": "#FFC078",
+      "yellow": "#EEFA9C",
+      "red": "#FF698F"
+    }
+  },
+  {
+    "id": "copper",
+    "name": "Copper",
+    "desc": "Cobre envelhecido e verde oxidado",
+    "colors": {
+      "bg": "#100C09",
+      "surface": "#201812",
+      "subtle": "#34271E",
+      "accent": "#E9A175",
+      "purple": "#C7A0E8",
+      "cyan": "#65D9CB",
+      "green": "#83DB9E",
+      "orange": "#FFB375",
+      "yellow": "#F6DE96",
+      "red": "#FF6D68"
+    }
+  }
+]
